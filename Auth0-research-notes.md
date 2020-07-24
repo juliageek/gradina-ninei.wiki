@@ -5,7 +5,7 @@ I followed these 2 tutorials:
 
 # Basic Authentication set-up
 
-**Before doing anything else: set up a database where to hold the user information. I thin MySQL should do the trick**
+**Before doing anything else: set up a database where to hold the user information. I think MySQL should do the trick. Can't remember all the steps to set it up, but I might write another writeup to have that done.**
 
 These are the steps to set up an Auth0 application:
 

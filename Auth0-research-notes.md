@@ -5,6 +5,8 @@ I followed these 2 tutorials:
 
 # Basic Authentication set-up
 
+**Before doing anything else: set up a database where to hold the user information. I thin MySQL should do the trick**
+
 These are the steps to set up an Auth0 application:
 
 1. Create a new application in the Auth0 management dashboard. DONE

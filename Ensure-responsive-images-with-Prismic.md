@@ -1,6 +1,9 @@
 First, we need to edit the metadata of the image field in Prismic, as explained here:
 https://user-guides.prismic.io/en/articles/762324-how-to-set-up-responsive-images
 
+This article goes into the JS code in more detail:
+https://prismic.io/docs/javascript/templating/images
+
 In the same article, we can see that the best way to use responsive images with through this html pattern:
 
 ```

@@ -1,0 +1,1 @@
+These are technical writeups that I put together in preparation for the project, to make development faster (once I get to it).

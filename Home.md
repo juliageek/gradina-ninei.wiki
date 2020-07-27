@@ -1,1 +1,1 @@
-Welcome to the gradina-ninei wiki!
+Welcome to the Gradina Ninei wiki! Here I'm putting together all my technical research notes before I actually start the coding part of the project. There are multiple reasons why I decided to do this, the main being that I found it's more efficient to think about things and make most of the technical decisions before I actually start coding. Like this, I can stand back and reflect on things before actual code is produced, so I minimize the risk of having to rewrite code.
